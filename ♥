@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Be My GF?</title>
+<style>
+/* CSS here (paste the CSS from before) */
+</style>
+</head>
+<body>
+<!-- HTML here (the box, buttons, gif container) -->
+<div class="box">
+  <h1>Will you be my gf? ♥♥</h1>
+  <button id="yesBtn">Yes</button>
+  <button id="noBtn">No</button>
+  <div id="gifContainer"></div>
+</div>
+
+<script>
+// JavaScript here (paste the JS from before)
+</script>
+</body>
+</html>
